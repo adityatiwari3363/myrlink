@@ -1,0 +1,6 @@
+{
+  "language": "en",
+  "direction": "ltr",
+  "fontFamily": "WorkflowEnglish / Inter",
+  "visibleText": "MYRLINK · A customer dials your business number over the telephone network. Your SIP provider delivers the incoming call to the PBX over the network. Example: press 1 for Sales, or press 2 for Support. The PBX routes the call to an available extension in the selected team. Voice flows both ways. Time, duration and outcome can appear in the call log."
+}

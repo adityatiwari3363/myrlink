@@ -1,0 +1,61 @@
+# Local infrastructure only. The existing Next.js site and platform API run on the host.
+# Generate .local/compose.env with scripts/configure-phase1-compose.mjs first.
+name: gulf-support-phase1
+services:
+  postgres:
+    image: postgres:18.7
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Generate local configuration}
+      PLATFORM_PASSWORD: ${PLATFORM_PASSWORD:?Generate local configuration}
+      WEB_PASSWORD: ${WEB_PASSWORD:?Generate local configuration}
+      IDENTITY_PASSWORD: ${IDENTITY_PASSWORD:?Generate local configuration}
+    ports: ["127.0.0.1:55432:5432"]
+    volumes:
+      - postgres-data:/var/lib/postgresql
+      - ./postgres/init.sh:/docker-entrypoint-initdb.d/01-foundation.sh:ro
+      - ../services/platform-api/migrations:/migrations:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:8.12.2-alpine
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD:?Generate local configuration}
+    command: ["redis-server", "/usr/local/etc/redis/redis.conf"]
+    ports: ["127.0.0.1:56379:6379"]
+    volumes:
+      - ../.local/redis.conf:/usr/local/etc/redis/redis.conf:ro
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  mailpit:
+    image: axllent/mailpit:v1.35.1
+    ports: ["127.0.0.1:8025:8025"]
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.3
+    command: ["start-dev", "--import-realm", "--http-port=8080"]
+    environment:
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/gulf_identity
+      KC_DB_USERNAME: identity_runtime
+      KC_DB_PASSWORD: ${IDENTITY_PASSWORD:?Generate local configuration}
+      KC_BOOTSTRAP_ADMIN_USERNAME: local-operator
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:?Generate local configuration}
+      KC_HOSTNAME: http://localhost:8080
+      KC_SMTP_HOST: mailpit
+      OIDC_CLIENT_SECRET: ${OIDC_CLIENT_SECRET:?Generate local configuration}
+    ports: ["127.0.0.1:8080:8080"]
+    volumes:
+      - ./keycloak/realm-template.json:/opt/keycloak/data/import/gulf-support-realm.json:ro
+      - ./keycloak/gulf-support:/opt/keycloak/themes/gulf-support:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  postgres-data:
+  redis-data:

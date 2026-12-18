@@ -1,0 +1,14 @@
+[
+  {
+    "name": "anonymous API and dashboard access denied",
+    "status": "passed"
+  },
+  {
+    "name": "Company A registration, email verification, required MFA, company transaction and dashboard",
+    "status": "passed"
+  },
+  {
+    "name": "Company B independent real registration and dashboard",
+    "status": "passed"
+  }
+]

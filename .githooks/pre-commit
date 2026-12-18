@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+npm run lint
+npm run typecheck
+npm run scan:secrets
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --pre-commit --redact
+else
+  echo "Install gitleaks to enable the required staged-secret check."
+  exit 1
+fi

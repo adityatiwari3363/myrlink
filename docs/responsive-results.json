@@ -1,0 +1,4131 @@
+{
+  "checked": 352,
+  "results": [
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        },
+        {
+          "tag": "TABLE",
+          "text": "Estimated recording storageCameras7 days14 days30 days41.21 TB2.4",
+          "class": "spec-table storage-table",
+          "left": 16,
+          "right": 416
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        },
+        {
+          "tag": "TABLE",
+          "text": "Estimated recording storageCameras7 days14 days30 days41.21 TB2.4",
+          "class": "spec-table storage-table",
+          "left": 16,
+          "right": 416
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 360,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        },
+        {
+          "tag": "TABLE",
+          "text": "Estimated recording storageCameras7 days14 days30 days41.21 TB2.4",
+          "class": "spec-table storage-table",
+          "left": 20,
+          "right": 420
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 768,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1024,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1280,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "width": 1920,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        },
+        {
+          "tag": "TABLE",
+          "text": "Estimated recording storageCameras7 days14 days30 days41.21 TB2.4",
+          "class": "spec-table storage-table",
+          "left": 16,
+          "right": 416
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        },
+        {
+          "tag": "TABLE",
+          "text": "Estimated recording storageCameras7 days14 days30 days41.21 TB2.4",
+          "class": "spec-table storage-table",
+          "left": 16,
+          "right": 416
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "How it works",
+          "class": "",
+          "left": 319,
+          "right": 382
+        },
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 405,
+          "right": 430
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        },
+        {
+          "tag": "TABLE",
+          "text": "Estimated recording storageCameras7 days14 days30 days41.21 TB2.4",
+          "class": "spec-table storage-table",
+          "left": 20,
+          "right": 420
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "FAQs",
+          "class": "",
+          "left": 409,
+          "right": 434
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 768,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/about",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/custom-software",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/contact",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/terms",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/thank-you",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        },
+        {
+          "tag": "TABLE",
+          "text": "السعة التقديرية للتسجيلالكاميرات٧ يوماً١٤ يوماً٣٠ يوماً٤١٫٢١ تيرا",
+          "class": "spec-table storage-table",
+          "left": -96,
+          "right": 304
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 320,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        },
+        {
+          "tag": "TABLE",
+          "text": "السعة التقديرية للتسجيلالكاميرات٧ يوماً١٤ يوماً٣٠ يوماً٤١٫٢١ تيرا",
+          "class": "spec-table storage-table",
+          "left": -56,
+          "right": 344
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 360,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        },
+        {
+          "tag": "TABLE",
+          "text": "السعة التقديرية للتسجيلالكاميرات٧ يوماً١٤ يوماً٣٠ يوماً٤١٫٢١ تيرا",
+          "class": "spec-table storage-table",
+          "left": -30,
+          "right": 370
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 390,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 768,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1024,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1280,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1440,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "light",
+      "width": 1920,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        },
+        {
+          "tag": "TABLE",
+          "text": "السعة التقديرية للتسجيلالكاميرات٧ يوماً١٤ يوماً٣٠ يوماً٤١٫٢١ تيرا",
+          "class": "spec-table storage-table",
+          "left": -96,
+          "right": 304
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "آلية العمل",
+          "class": "",
+          "left": -27,
+          "right": 18
+        },
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -123,
+          "right": -50
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 320,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 320,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "ENEnglishEnglish",
+          "class": "",
+          "left": 72,
+          "right": 322
+        },
+        {
+          "tag": "A",
+          "text": "عالعربيةالمملكة العربية السعودية",
+          "class": "",
+          "left": 72,
+          "right": 322
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -83,
+          "right": -10
+        },
+        {
+          "tag": "TABLE",
+          "text": "السعة التقديرية للتسجيلالكاميرات٧ يوماً١٤ يوماً٣٠ يوماً٤١٫٢١ تيرا",
+          "class": "spec-table storage-table",
+          "left": -56,
+          "right": 344
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 360,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 360,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        },
+        {
+          "tag": "TABLE",
+          "text": "السعة التقديرية للتسجيلالكاميرات٧ يوماً١٤ يوماً٣٠ يوماً٤١٫٢١ تيرا",
+          "class": "spec-table storage-table",
+          "left": -30,
+          "right": 370
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": [
+        {
+          "tag": "A",
+          "text": "الأسئلة الشائعة",
+          "class": "",
+          "left": -57,
+          "right": 16
+        }
+      ]
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 390,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 390,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 768,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 768,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1024,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1280,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1440,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/ip-pbx",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/ip-cctv",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/custom-software",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/invoicing-system",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/about",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/contact",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/privacy-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/terms",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/cookie-policy",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    },
+    {
+      "locale": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "path": "/ar/thank-you",
+      "overflow": false,
+      "scrollWidth": 1920,
+      "issues": []
+    }
+  ]
+}

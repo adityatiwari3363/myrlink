@@ -1,0 +1,75 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    ".next-phase1/types/**/*.ts",
+    ".next-phase1/dev/types/**/*.ts",
+    ".next-phase1-build-1797448425562/types/**/*.ts",
+    ".next-phase1-build-1797448425562/dev/types/**/*.ts",
+    ".next-phase1-build-1797448642387/types/**/*.ts",
+    ".next-phase1-build-1797448642387/dev/types/**/*.ts",
+    ".next-phase1-build-1797448782724/types/**/*.ts",
+    ".next-phase1-build-1797448782724/dev/types/**/*.ts",
+    ".next-phase1-build-1797491023892/types/**/*.ts",
+    ".next-phase1-build-1797491023892/dev/types/**/*.ts",
+    ".next-phase1-build-1797491477726/types/**/*.ts",
+    ".next-phase1-build-1797491477726/dev/types/**/*.ts",
+    ".next-phase1-build-1797493486622/types/**/*.ts",
+    ".next-phase1-build-1797493486622/dev/types/**/*.ts",
+    ".next-phase1-build-1797493691113/types/**/*.ts",
+    ".next-phase1-build-1797493691113/dev/types/**/*.ts",
+    ".next-phase1-build-1797515477683/types/**/*.ts",
+    ".next-phase1-build-1797515477683/dev/types/**/*.ts",
+    ".next-phase1-build-1797515523400/types/**/*.ts",
+    ".next-phase1-build-1797515523400/dev/types/**/*.ts",
+    ".next-phase1-build-1797515801495/types/**/*.ts",
+    ".next-phase1-build-1797515801495/dev/types/**/*.ts",
+    ".next-phase1-build-1797515891879/types/**/*.ts",
+    ".next-phase1-build-1797515891879/dev/types/**/*.ts",
+    ".next-phase1-build-1797516469717/types/**/*.ts",
+    ".next-phase1-build-1797516469717/dev/types/**/*.ts",
+    ".next-phase1-build-1797516503113/types/**/*.ts",
+    ".next-phase1-build-1797516503113/dev/types/**/*.ts",
+    ".next-phase1-build-1797516562740/types/**/*.ts",
+    ".next-phase1-build-1797516562740/dev/types/**/*.ts",
+  ],
+  "exclude": [
+    "node_modules",
+    ".next-cache-*",
+    "services",
+    ".local",
+    ".phase1-review"
+  ]
+}

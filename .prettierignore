@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-cache-*
+package-lock.json
+docs/PROJECT-RULES.md
+docs/security/*copy.md
+test-results
+playwright-report
+docs/demo-recordings
+docs/lighthouse.report.html
+docs/lighthouse.report.json

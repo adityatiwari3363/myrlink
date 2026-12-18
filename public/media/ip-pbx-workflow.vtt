@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00.000 --> 00:05.000
+A customer dials your business number over the telephone network.
+
+00:05.000 --> 00:10.000
+Your SIP provider delivers the incoming call to the PBX over the network.
+
+00:10.000 --> 00:15.000
+Example: press 1 for Sales, or press 2 for Support.
+
+00:15.000 --> 00:20.000
+The PBX routes the call to an available extension in the selected team.
+
+00:20.000 --> 00:25.000
+Voice flows both ways. Time, duration and outcome can appear in the call log.

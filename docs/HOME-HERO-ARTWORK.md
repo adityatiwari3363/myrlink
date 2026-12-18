@@ -1,0 +1,9 @@
+# Homepage artwork and hover motion
+
+Built-in image_gen edited the user's latest attached connected-business illustration. Active project asset: public/images/home-connected-business-transparent.png (1448 × 1086 PNG, alpha confirmed). Original product-page illustrations are retained; only the shared English/Arabic homepage hero now selects this asset.
+
+Final prompt: Preserve the central Gulf Support software panel, bottom-left phone, upper-right CCTV camera, bottom-right code/dashboard, existing composition, branding/lettering, violet/cyan/magenta palette and 3D style. Remove the damaged grainy outer circular haze, noisy speckles and edge debris. Empty space must be genuine transparent alpha with clean antialiased edges; keep restrained local cable/icon glows. Remove the isolated bottom-right white four-point mark. Keep every device, coiled cord and icon intact, sharpen without redesigning, landscape 4:3 with modest transparent margins for pale lavender #f7f8fd and dark navy #101329 backgrounds.
+
+The result is AI edited and may differ in small details. StaticImage supplies responsive sizing, intrinsic dimensions, eager loading and high fetch priority for the hero. CSS provides a 400ms lift/tilt/glow on fine-pointer hover and resets on exit. No pointer tracking, inline styles or client JavaScript added. Touch devices, reduced motion and the existing paused-motion preference disable the transform.
+
+Validation: production build including TypeScript and ESLint pass. Two Playwright tests verify hover movement/reset, paused motion and reduced motion. Twelve theme/locale/viewport combinations (light/dark × English/Arabic × 360/768/1280px) decoded with no horizontal overflow, inline image styles or page errors. Touch emulation retained transform:none. Light desktop and dark phone screenshots inspected. Physical-device verification remains unverified.

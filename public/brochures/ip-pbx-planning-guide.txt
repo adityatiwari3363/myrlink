@@ -1,0 +1,13 @@
+MYRLINK — IP-PBX PLANNING GUIDE
+This is a planning checklist, not a manufacturer datasheet or a warranty.
+
+1. Count users, locations and simultaneous calls.
+2. Record existing carrier and number-porting requirements.
+3. Compare on-premise, cloud and hybrid deployment.
+4. Verify handsets, codecs, gateways and CRM compatibility.
+5. Design VLANs, QoS, secure remote access, TLS/SRTP and firewall policies.
+6. Define call recording consent, access and retention.
+7. Agree power backup, restore tests and failover requirements.
+8. Confirm installation scope, licensing, warranty, AMC and response times in writing.
+
+Visit /contact on the website to request a scoped proposal.

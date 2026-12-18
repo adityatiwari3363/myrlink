@@ -1,0 +1,17 @@
+{
+  "runAt": "2026-12-17T13:54:49.432Z",
+  "results": [
+    {
+      "name": "invalid-email cannot create an application session",
+      "status": "passed"
+    },
+    {
+      "name": "duplicate registration enumeration review",
+      "status": "generic or continuation response; no session issued"
+    },
+    {
+      "name": "duplicate-email cannot create an application session",
+      "status": "passed"
+    }
+  ]
+}

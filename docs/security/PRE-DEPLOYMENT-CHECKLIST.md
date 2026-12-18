@@ -1,0 +1,23 @@
+# Pre-deployment checklist — 15 December 2026
+
+All 15 source checklist items assessed. A Not Applicable item is not a verified protection. This application is ready for local review; production launch remains blocked by the unresolved configuration and business-data checks below.
+
+| #   | Source checklist item                             | Status                   | Evidence / next step                                                                                                                                    |
+| --- | ------------------------------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | All API endpoints have appropriate authorization  | Local check passed       | Contact is intentionally public with exact origin, bot and rate controls. Health exposes only status. There are no private APIs. Verify actual ingress. |
+| 2   | Resource ownership is validated                   | Not Applicable           | No private user-owned resources or user accounts.                                                                                                       |
+| 3   | No confidential API keys are exposed              | Unverified in full       | Local common-pattern scan passes; no credentials supplied. Full gitleaks/history and hosted artifact review still required.                             |
+| 4   | Prices and payments are verified server-side      | Not Applicable           | No payments or server-side price calculation here. External app must be separately reviewed.                                                            |
+| 5   | Authentication and OTP systems are secured        | Not Applicable           | No authentication or OTP.                                                                                                                               |
+| 6   | User inputs are validated on the backend          | Local check passed       | Strict schema, bounded stream, header injection and unknown-field regression tests.                                                                     |
+| 7   | Database queries are protected against injection  | Not Applicable           | No SQL/NoSQL database. Redis commands use fixed command structure and hashed keys.                                                                      |
+| 8   | File uploads are securely handled                 | Not Applicable           | No uploads. Fixed-path public planning-guide download only.                                                                                             |
+| 9   | JWT and session security is implemented           | Not Applicable           | No JWT, login session or authentication cookies.                                                                                                        |
+| 10  | Rate limiting and resource protection are enabled | Unverified in production | Atomic Redis logic and 429 tests pass with mocks. Configure Upstash, trusted Vercel ingress, body/WAF limits and timeouts.                              |
+| 11  | Database access policies are verified             | Not Applicable           | No lead database or Supabase.                                                                                                                           |
+| 12  | AI tools have restricted permissions              | Not Applicable           | No AI feature or runtime tool calls.                                                                                                                    |
+| 13  | Dependencies are scanned for vulnerabilities      | Local check passed       | npm audit: zero known vulnerabilities. Lockfile pinned, Dependabot and CI supplied; hosted CI unrun.                                                    |
+| 14  | Production configurations are hardened            | Unverified               | Local CSP/headers/error behavior verified. TLS, canonical DNS, HSTS, preview protection, service keys and monitoring need hosted checks.                |
+| 15  | Security regression tests have passed             | Local check passed       | 19 unit/route tests and origin/IP-limit mutation verification. Browser checks recorded in SECURITY-REPORT.md. Real providers remain untested.           |
+
+Do not launch until the operator confirms legal/contact details and policy drafts, verifies actual offerings, configures services and confirms the hosted controls in docs/DEPLOYMENT.md. Deployment requires the user's explicit approval.

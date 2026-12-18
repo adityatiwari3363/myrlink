@@ -1,0 +1,46 @@
+[
+  {
+    "name": "password sign-in requires MFA and rejects an incorrect code",
+    "status": "passed"
+  },
+  {
+    "name": "successful sign-in rotates the application session",
+    "status": "passed"
+  },
+  {
+    "name": "authorization callback replay cannot issue another session",
+    "status": "passed"
+  },
+  {
+    "name": "logout removes browser/server sessions and revokes API access",
+    "status": "passed"
+  },
+  {
+    "name": "expired password-recovery link is rejected",
+    "status": "passed"
+  },
+  {
+    "name": "recovery responses do not disclose whether an email exists",
+    "status": "passed"
+  },
+  {
+    "name": "real password reset completes without bypassing fresh MFA sign-in",
+    "status": "passed"
+  },
+  {
+    "name": "used password-recovery link cannot be used again",
+    "status": "passed"
+  },
+  {
+    "name": "new password plus existing authenticator permits sign-in",
+    "status": "passed"
+  },
+  {
+    "name": "private dashboard renders in Arabic and on a phone",
+    "status": "passed"
+  },
+  {
+    "name": "expired application sessions cannot read the profile or dashboard",
+    "status": "passed"
+  }
+]

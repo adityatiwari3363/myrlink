@@ -1,0 +1,14 @@
+{
+  "observedOn": "2026-12-17",
+  "surface": "Local Keycloak login",
+  "selector": "#kc-header-wrapper",
+  "initialAxeRule": "color-contrast",
+  "initialImpact": "serious",
+  "initialForeground": "#ffffff",
+  "initialBackground": "#f7f8fd",
+  "initialRatio": 1.06,
+  "cause": "Parent provider theme's important white text rule overrode the custom inherited heading color.",
+  "fix": "Explicit light/dark heading colors, including validated visual preference overrides, without authentication/protocol changes.",
+  "followUp": "phase1-presentation.mjs completed with no reported axe violations; see presentation-results.json",
+  "fullAccessibilityCompliance": "Unverified"
+}

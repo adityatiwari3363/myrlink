@@ -1,0 +1,803 @@
+{
+  "runAt": "2026-12-17T07:16:09.703Z",
+  "results": [
+    {
+      "path": "/login",
+      "width": 1920,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 1920,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/login",
+      "width": 1920,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 1920,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/login",
+      "width": 1920,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 1920,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/login",
+      "width": 1920,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 1920,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/login",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/login",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/about",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/privacy-policy",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/custom-software",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/invoicing-system",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/contact",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar/about",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/privacy-policy",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/terms",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/cookie-policy",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar/about",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/privacy-policy",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/terms",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/cookie-policy",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 1024,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 1024,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ip-pbx",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ip-cctv",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 1024,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 1024,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 1024,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 1024,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 1024,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 1024,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 768,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 768,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ip-pbx",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ip-cctv",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 768,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 768,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 768,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/login",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/login",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/login",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/login",
+      "width": 360,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 360,
+      "theme": "light",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/login",
+      "width": 360,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/register",
+      "width": 360,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "ltr",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/login",
+      "width": 360,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 360,
+      "theme": "light",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "path": "/ar/login",
+      "width": 360,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 0,
+      "failureDetails": []
+    },
+    {
+      "path": "/ar/register",
+      "width": 360,
+      "theme": "dark",
+      "overflow": false,
+      "dir": "rtl",
+      "headings": 1,
+      "consoleErrors": 0,
+      "failedRequests": 4,
+      "failureDetails": [
+        {
+          "path": "/ar",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/forgot-password",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/ar/register",
+          "reason": "net::ERR_ABORTED"
+        },
+        {
+          "path": "/login",
+          "reason": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "name": "identity-provider password visibility control",
+      "status": "passed"
+    },
+    {
+      "name": "private filesystem paths return 404",
+      "status": "passed"
+    },
+    {
+      "name": "requested localhost:3000",
+      "status": 200,
+      "title": "Business technology, thoughtfully connected | Gulf Support",
+      "heading": "Good technology.\nBetter business.\nAll connected."
+    }
+  ],
+  "issues": []
+}

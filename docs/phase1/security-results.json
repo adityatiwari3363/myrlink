@@ -1,0 +1,58 @@
+[
+  {
+    "name": "two independent tenants are provisioned",
+    "status": "passed"
+  },
+  {
+    "name": "anonymous resource and mutation requests denied",
+    "status": "passed"
+  },
+  {
+    "name": "cross-tenant reads, updates, audit access and deletion denied",
+    "status": "passed"
+  },
+  {
+    "name": "profile only returns the authenticated membership",
+    "status": "passed"
+  },
+  {
+    "name": "public role/tenant/owner mass assignment rejected",
+    "status": "passed"
+  },
+  {
+    "name": "company onboarding is idempotent under concurrent retries",
+    "status": "passed"
+  },
+  {
+    "name": "runtime role cannot bypass RLS or own tenant tables",
+    "status": "passed"
+  },
+  {
+    "name": "PostgreSQL denies unscoped and cross-tenant table reads/writes",
+    "status": "passed"
+  },
+  {
+    "name": "read-only role can read but cannot update company",
+    "status": "passed"
+  },
+  {
+    "name": "BFF cross-origin and missing-CSRF mutations rejected",
+    "status": "passed"
+  },
+  {
+    "name": "forged session cookies and malformed tokens denied",
+    "status": "passed"
+  },
+  {
+    "name": "unknown and SQL-shaped tenant identifiers cannot select data",
+    "status": "passed"
+  },
+  {
+    "name": "wrong callback state cannot issue a session",
+    "status": "passed"
+  },
+  {
+    "name": "SQL and API company protections detect removed defenses",
+    "status": "passed"
+  }
+]

@@ -1,0 +1,56 @@
+.dashboard { display:grid; gap:20px; color:var(--ink); }
+.topline { display:flex; align-items:flex-start; justify-content:space-between; gap:24px; }
+.eyebrow { display:block; margin-bottom:9px; color:var(--accent); font-size:10px; font-weight:750; letter-spacing:.14em; }
+.topline h3 { margin:0; font-size:clamp(22px,3vw,30px); letter-spacing:-.035em; }
+.topline p,.panelHeading p { margin:7px 0 0; max-width:650px; color:var(--muted); font-size:13px; line-height:1.7; }
+.refresh { flex:none; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink); padding:11px 15px; font:inherit; font-size:12px; font-weight:650; cursor:pointer; transition:transform .2s,border-color .2s,background .2s; }
+.refresh:hover { transform:translateY(-2px); border-color:var(--accent); background:var(--accent-soft); }
+.refresh span { display:inline-block; margin-inline-end:5px; color:var(--accent); font-size:16px; }
+.updated { justify-self:end; margin:-13px 2px -8px; color:var(--muted); font-size:11px; }
+.metricGrid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:13px; }
+.metric,.panel { border:1px solid var(--line); border-radius:16px; background:var(--surface); box-shadow:0 12px 36px #101c3810; }
+.metric { display:grid; gap:8px; padding:19px; }
+.metric > span,.metric small { color:var(--muted); font-size:11px; }
+.metric strong { font-size:clamp(23px,3vw,31px); letter-spacing:-.045em; font-variant-numeric:tabular-nums; }
+.metric small { color:var(--accent); }
+.visualGrid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.panel { min-width:0; padding:22px; }
+.panelHeading { display:flex; align-items:flex-start; justify-content:space-between; gap:14px; margin-bottom:21px; }
+.panelHeading h4 { margin:0; font-size:16px; letter-spacing:-.02em; }
+.panelHeading p { font-size:11px; }
+.sampleTag { flex:none; padding:5px 8px; border:1px solid color-mix(in srgb,var(--accent) 22%,var(--line)); border-radius:999px; color:var(--accent); background:var(--accent-soft); font-size:9px; font-weight:750; letter-spacing:.08em; }
+.outcomeChart { display:grid; gap:15px; padding-block:4px 8px; }
+.outcomeRow { display:grid; grid-template-columns:92px minmax(50px,1fr) 42px; align-items:center; gap:12px; font-size:11px; }
+.outcomeRow > span { color:var(--muted); }
+.outcomeRow strong { text-align:end; font-size:12px; font-variant-numeric:tabular-nums; }
+.barTrack,.capacityTrack { height:9px; overflow:hidden; border-radius:999px; background:var(--paper); }
+.barTrack span,.capacityTrack span { display:block; height:100%; border-radius:inherit; transition:width .3s ease; }
+.queueList { display:grid; }
+.queueRow { display:grid; grid-template-columns:minmax(70px,1fr) auto auto minmax(46px,.8fr) 34px; align-items:center; gap:10px; padding-block:11px; border-top:1px solid var(--line); font-size:10px; }
+.queueRow strong { font-size:11px; }
+.queueRow > span { color:var(--muted); font-variant-numeric:tabular-nums; }
+.queueRow > span:nth-child(3) { font-variant-numeric:tabular-nums; }
+.queueRow b { text-align:end; font-size:10px; font-variant-numeric:tabular-nums; }
+.sla { height:5px; overflow:hidden; border-radius:99px; background:var(--paper); }
+.sla span { display:block; height:100%; border-radius:inherit; background:var(--accent); }
+.calculator { grid-column:1/-1; }
+.calculatorBody { display:grid; grid-template-columns:minmax(220px,.72fr) 1fr; gap:34px; align-items:center; }
+.controls { display:grid; gap:20px; }
+.controls label { display:grid; grid-template-columns:1fr auto; gap:10px 18px; color:var(--muted); font-size:12px; }
+.controls output { color:var(--ink); font-weight:750; font-variant-numeric:tabular-nums; }
+.controls input { grid-column:1/-1; width:100%; accent-color:var(--accent); cursor:pointer; }
+.estimateOutput { display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:8px 12px; padding-top:13px; border-top:1px solid var(--line); }
+.estimateOutput span { color:var(--muted); font-size:10px; line-height:1.5; }
+.estimateOutput strong { font-size:17px; font-variant-numeric:tabular-nums; }
+.capacityChart { padding:18px; border:1px solid var(--line); border-radius:13px; background:color-mix(in srgb,var(--paper) 72%,var(--surface)); }
+.chartScale { display:flex; justify-content:space-between; margin-bottom:8px; color:var(--muted); font-size:9px; font-variant-numeric:tabular-nums; }
+.capacityTrack { height:14px; background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 25%),color-mix(in srgb,var(--accent-soft) 50%,var(--paper)); }
+.capacityTrack span { background:linear-gradient(90deg,var(--accent),#78a4ff); box-shadow:0 0 18px color-mix(in srgb,var(--accent) 28%,transparent); }
+.chartLabels { display:flex; justify-content:space-between; gap:12px; margin-top:10px; font-size:10px; }
+.chartLabels span { color:var(--muted); }
+.referenceBand { display:flex; align-items:center; gap:9px; margin-top:24px; padding-top:13px; border-top:1px solid var(--line); color:var(--muted); font-size:10px; line-height:1.5; }
+.referenceBand span { width:9px; height:9px; flex:none; border-radius:50%; background:#e7ad32; }
+.footnote { margin:12px 0 0; color:var(--muted); font-size:10px; line-height:1.65; }
+@media (max-width:900px) { .metricGrid { grid-template-columns:repeat(2,minmax(0,1fr)); } .visualGrid { grid-template-columns:1fr; } }
+@media (max-width:620px) { .topline { flex-direction:column; } .refresh { align-self:flex-start; } .panel { padding:17px; } .calculatorBody { grid-template-columns:1fr; gap:24px; } .queueRow { grid-template-columns:minmax(55px,1fr) auto auto 42px 30px; gap:7px; font-size:9px; } .queueRow strong { font-size:10px; } .referenceBand { align-items:flex-start; } }
+@media (prefers-reduced-motion:reduce) { .refresh,.barTrack span,.capacityTrack span { transition:none; } }

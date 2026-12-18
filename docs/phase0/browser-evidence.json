@@ -1,0 +1,310 @@
+{
+  "layouts": [
+    {
+      "path": "/",
+      "width": 1280,
+      "status": 200,
+      "h1": "Good technology.Better business.All connected.",
+      "overflow": false,
+      "nav": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Sawt Cloud⌄",
+          "href": "/ip-pbx"
+        },
+        {
+          "text": "CCTV Security Solution⌄",
+          "href": "/ip-cctv"
+        },
+        {
+          "text": "Software Solution⌄",
+          "href": "/custom-software"
+        },
+        {
+          "text": "Fatoora System⌄",
+          "href": "/invoicing-system"
+        },
+        {
+          "text": "Contact us⌄",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "h1": "Good technology.Better business.All connected.",
+      "overflow": false,
+      "nav": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Sawt Cloud⌄",
+          "href": "/ip-pbx"
+        },
+        {
+          "text": "CCTV Security Solution⌄",
+          "href": "/ip-cctv"
+        },
+        {
+          "text": "Software Solution⌄",
+          "href": "/custom-software"
+        },
+        {
+          "text": "Fatoora System⌄",
+          "href": "/invoicing-system"
+        },
+        {
+          "text": "Contact us⌄",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "h1": "Good technology.Better business.All connected.",
+      "overflow": false,
+      "nav": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Sawt Cloud⌄",
+          "href": "/ip-pbx"
+        },
+        {
+          "text": "CCTV Security Solution⌄",
+          "href": "/ip-cctv"
+        },
+        {
+          "text": "Software Solution⌄",
+          "href": "/custom-software"
+        },
+        {
+          "text": "Fatoora System⌄",
+          "href": "/invoicing-system"
+        },
+        {
+          "text": "Contact us⌄",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "path": "/ar",
+      "width": 390,
+      "status": 200,
+      "h1": "تقنية أفضل.أعمال أكثر سلاسة.كلها مترابطة.",
+      "overflow": false,
+      "nav": [
+        {
+          "text": "الرئيسية",
+          "href": "/ar"
+        },
+        {
+          "text": "صوت كلاود⌄",
+          "href": "/ar/ip-pbx"
+        },
+        {
+          "text": "حلول المراقبة الأمنية⌄",
+          "href": "/ar/ip-cctv"
+        },
+        {
+          "text": "حلول البرمجيات⌄",
+          "href": "/ar/custom-software"
+        },
+        {
+          "text": "نظام فاتورة⌄",
+          "href": "/ar/invoicing-system"
+        },
+        {
+          "text": "تواصل معنا⌄",
+          "href": "/ar/contact"
+        }
+      ]
+    },
+    {
+      "path": "/ip-pbx",
+      "width": 1280,
+      "status": 200,
+      "h1": "A better connection. Every conversation.",
+      "overflow": false,
+      "nav": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Sawt Cloud⌄",
+          "href": "/ip-pbx"
+        },
+        {
+          "text": "CCTV Security Solution⌄",
+          "href": "/ip-cctv"
+        },
+        {
+          "text": "Software Solution⌄",
+          "href": "/custom-software"
+        },
+        {
+          "text": "Fatoora System⌄",
+          "href": "/invoicing-system"
+        },
+        {
+          "text": "Contact us⌄",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "path": "/contact",
+      "width": 390,
+      "status": 200,
+      "h1": "What’s nextfor your business?",
+      "overflow": false,
+      "formDisabled": true,
+      "nav": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Sawt Cloud⌄",
+          "href": "/ip-pbx"
+        },
+        {
+          "text": "CCTV Security Solution⌄",
+          "href": "/ip-cctv"
+        },
+        {
+          "text": "Software Solution⌄",
+          "href": "/custom-software"
+        },
+        {
+          "text": "Fatoora System⌄",
+          "href": "/invoicing-system"
+        },
+        {
+          "text": "Contact us⌄",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "uiErrors": {
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpErrors": []
+  },
+  "routes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/ip-pbx",
+      "status": 200
+    },
+    {
+      "path": "/ip-cctv",
+      "status": 200
+    },
+    {
+      "path": "/custom-software",
+      "status": 200
+    },
+    {
+      "path": "/invoicing-system",
+      "status": 200
+    },
+    {
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "path": "/contact",
+      "status": 200
+    },
+    {
+      "path": "/privacy-policy",
+      "status": 200
+    },
+    {
+      "path": "/terms",
+      "status": 200
+    },
+    {
+      "path": "/cookie-policy",
+      "status": 200
+    },
+    {
+      "path": "/thank-you",
+      "status": 200
+    },
+    {
+      "path": "/ar",
+      "status": 200
+    },
+    {
+      "path": "/ar/about",
+      "status": 200
+    },
+    {
+      "path": "/ar/contact",
+      "status": 200
+    },
+    {
+      "path": "/login",
+      "status": 404
+    },
+    {
+      "path": "/register",
+      "status": 404
+    },
+    {
+      "path": "/forgot-password",
+      "status": 404
+    },
+    {
+      "path": "/reset-password",
+      "status": 404
+    },
+    {
+      "path": "/verify-email",
+      "status": 404
+    },
+    {
+      "path": "/dashboard",
+      "status": 404
+    },
+    {
+      "path": "/api/v1/auth/me",
+      "status": 404
+    }
+  ],
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok"
+    }
+  },
+  "headers": {
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-[REDACTED]' 'strict-dynamic' https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'nonce-[REDACTED]'; style-src-attr 'none'; img-src 'self' data: https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://challenges.cloudflare.com https://www.google-analytics.com https://region1.google-analytics.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "cross-origin-opener-policy": "same-origin",
+    "cache-control": "no-store",
+    "x-robots-tag": "noindex, nofollow"
+  }
+}
