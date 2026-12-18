@@ -22,7 +22,7 @@ jobs:
       - run: npm run scan:secrets
       - run: npm audit --audit-level=high
       - run: npm audit --prefix services/platform-api --audit-level=high
-      - uses: gitleaks/gitleaks-action@v2
+      - uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npx playwright install --with-deps chromium
